@@ -1,0 +1,16 @@
+{
+  "version": "1.2.0",
+  "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/v1.2.0/dcd-renamer-v1.2.0.zip",
+  "sha256": "441d5e20fe8c1642fc5c16da27fac672bd9941a1c4c8295596017a80cc2ac59f",
+  "release_notes": "车拍助手 v1.2.0\n全新界面，更高效的标记体验\n\n全新视觉设计\n• 全面升级软件界面及品牌 LOGO。\n• 支持浅色、深色及跟随系统主题。\n\n标记体验优化\n• 优化照片拖放、预览及切换流畅度。\n• 支持鼠标右键快速取消标记、方向键切换原片。\n• 新增图文漏点检查，方便核对遗漏的拍摄点位。\n\n新增新手向导\n• 通过动画演示主要操作，帮助快速上手。\n\n其他优化\n• 完善版本更新提醒机制。\n• 优化软件性能及稳定性，修复已知问题。",
+  "mandatory": false,
+  "platforms": {
+    "macos-arm64": {
+      "version": "1.2.0",
+      "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/v1.2.0/dcd-renamer-v1.2.0-macos-arm64.zip",
+      "sha256": "be95b3cfaa1f75defca3a4bad1f2cec9d98a8a7f8fa6a82277f01bd6617dd30f",
+      "release_notes": "车拍助手 v1.2.0\n全新界面，更高效的标记体验\n\n全新视觉设计\n• 全面升级软件界面及品牌 LOGO。\n• 支持浅色、深色及跟随系统主题。\n\n标记体验优化\n• 优化照片拖放、预览及切换流畅度。\n• 支持鼠标右键快速取消标记、方向键切换原片。\n• 新增图文漏点检查，方便核对遗漏的拍摄点位。\n\n新增新手向导\n• 通过动画演示主要操作，帮助快速上手。\n\n其他优化\n• 完善版本更新提醒机制。\n• 优化软件性能及稳定性，修复已知问题。",
+      "mandatory": false
+    }
+  }
+}
