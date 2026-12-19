@@ -1,16 +1,30 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/v1.2.0/dcd-renamer-v1.2.0.zip",
-  "sha256": "441d5e20fe8c1642fc5c16da27fac672bd9941a1c4c8295596017a80cc2ac59f",
-  "release_notes": "车拍助手 v1.2.0\n全新界面，更高效的标记体验\n\n全新视觉设计\n• 全面升级软件界面及品牌 LOGO。\n• 支持浅色、深色及跟随系统主题。\n\n标记体验优化\n• 优化照片拖放、预览及切换流畅度。\n• 支持鼠标右键快速取消标记、方向键切换原片。\n• 新增图文漏点检查，方便核对遗漏的拍摄点位。\n\n新增新手向导\n• 通过动画演示主要操作，帮助快速上手。\n\n其他优化\n• 完善版本更新提醒机制。\n• 优化软件性能及稳定性，修复已知问题。",
+  "version": "1.2.1",
+  "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Windows-x64.zip",
+  "sha256": "6a7d4dca62284601f3211ebe95a46bdd83eb3a06a77e58c31080743f9c483e8f",
+  "release_notes": "车拍助手 v1.2.1\n\n更新下载更省流量\n• 从本版起，后续更新优先复用本机文件，只下载有变化的部分。\n• 下载时可查看进度、大小和速度，安装前可取消。\n\n安装与卸载\n• Windows 新安装的文件夹和主程序统一使用「车拍助手」名称。\n• Windows 新增托盘菜单，可选择关闭窗口时退出或收到托盘。\n• 新增卸载确认页和进度提示，可核对版本和安装位置，保留照片与其他版本。\n• 修复 Windows 预览照片时偶发的文件占用问题，优化改名提示。\n\n从 1.2.0 首次升级需要完整下载一次。",
   "mandatory": false,
+  "size": 57964700,
+  "blockmap": {
+    "format": 1,
+    "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Windows-x64.zip.map",
+    "size": 148162,
+    "sha256": "cdf4ab9b08dc68b758a560b3a2566bdad7cec57b6e8ccde82737ea6dac692551"
+  },
   "platforms": {
     "macos-arm64": {
-      "version": "1.2.0",
-      "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/v1.2.0/dcd-renamer-v1.2.0-macos-arm64.zip",
-      "sha256": "be95b3cfaa1f75defca3a4bad1f2cec9d98a8a7f8fa6a82277f01bd6617dd30f",
-      "release_notes": "车拍助手 v1.2.0\n全新界面，更高效的标记体验\n\n全新视觉设计\n• 全面升级软件界面及品牌 LOGO。\n• 支持浅色、深色及跟随系统主题。\n\n标记体验优化\n• 优化照片拖放、预览及切换流畅度。\n• 支持鼠标右键快速取消标记、方向键切换原片。\n• 新增图文漏点检查，方便核对遗漏的拍摄点位。\n\n新增新手向导\n• 通过动画演示主要操作，帮助快速上手。\n\n其他优化\n• 完善版本更新提醒机制。\n• 优化软件性能及稳定性，修复已知问题。",
-      "mandatory": false
+      "version": "1.2.1",
+      "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Mac-AppleSilicon.zip",
+      "sha256": "80efc511e0e6387f8a877238e8573b3add678c27daba60c803e72913eb628d5e",
+      "release_notes": "车拍助手 v1.2.1\n\n更新下载更省流量\n• 从本版起，后续更新优先复用本机文件，只下载有变化的部分。\n• 下载时可查看进度、大小和速度，安装前可取消。\n\n安装与卸载\n• Windows 新安装的文件夹和主程序统一使用「车拍助手」名称。\n• Windows 新增托盘菜单，可选择关闭窗口时退出或收到托盘。\n• 新增卸载确认页和进度提示，可核对版本和安装位置，保留照片与其他版本。\n• 修复 Windows 预览照片时偶发的文件占用问题，优化改名提示。\n\n从 1.2.0 首次升级需要完整下载一次。",
+      "mandatory": false,
+      "size": 27331683,
+      "blockmap": {
+        "format": 1,
+        "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Mac-AppleSilicon.zip.map",
+        "size": 92609,
+        "sha256": "42770a3d42b8123b5fa25f986827df5a867f47e83b7bf733c140ec7ee51111e3"
+      }
     }
   }
 }
