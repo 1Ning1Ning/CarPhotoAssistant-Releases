@@ -1,29 +1,29 @@
 {
-  "version": "1.2.1",
-  "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Windows-x64.zip",
-  "sha256": "6a7d4dca62284601f3211ebe95a46bdd83eb3a06a77e58c31080743f9c483e8f",
-  "release_notes": "车拍助手 v1.2.1\n\n更新下载更省流量\n• 从本版起，后续更新优先复用本机文件，只下载有变化的部分。\n• 下载时可查看进度、大小和速度，安装前可取消。\n\n安装与卸载\n• Windows 新安装的文件夹和主程序统一使用「车拍助手」名称。\n• Windows 新增托盘菜单，可选择关闭窗口时退出或收到托盘。\n• 新增卸载确认页和进度提示，可核对版本和安装位置，保留照片与其他版本。\n• 修复 Windows 预览照片时偶发的文件占用问题，优化改名提示。\n\n从 1.2.0 首次升级需要完整下载一次。",
+  "version": "1.2.2",
+  "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.2-Windows-x64.zip",
+  "sha256": "349b0df4bee5701cfbf723508470c66d91e3efac8e4664173be304034a160a58",
+  "release_notes": "车拍助手 v1.2.2\n\n原片预览\n• 把鼠标指向想看的细节，滚动滚轮即可围绕该位置放大或缩小。双击恢复全图。\n\n工作区大小可自由调整\n• 左右拖动中间的分隔条，调整原片区和标准点位区的宽度。\n• 导入照片后，上下拖动文件名下方的分隔条，调整大图和缩略图区的高度。\n• 调整后的比例自动保存。双击分隔条还原默认比例，拖动时按 Esc 取消。\n\n软件更新\n• 检查结果跟随深浅色主题，版本对比更清晰。检查或下载失败时，可展开查看详情。",
   "mandatory": false,
-  "size": 57964700,
+  "size": 57990188,
   "blockmap": {
     "format": 1,
-    "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Windows-x64.zip.map",
-    "size": 148162,
-    "sha256": "cdf4ab9b08dc68b758a560b3a2566bdad7cec57b6e8ccde82737ea6dac692551"
+    "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.2-Windows-x64.zip.map",
+    "size": 148099,
+    "sha256": "30bfcadac93b1d1d1a504b014d8624ba8262739fb0a97b89856fb8b376a62364"
   },
   "platforms": {
     "macos-arm64": {
-      "version": "1.2.1",
-      "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Mac-AppleSilicon.zip",
-      "sha256": "80efc511e0e6387f8a877238e8573b3add678c27daba60c803e72913eb628d5e",
-      "release_notes": "车拍助手 v1.2.1\n\n更新下载更省流量\n• 从本版起，后续更新优先复用本机文件，只下载有变化的部分。\n• 下载时可查看进度、大小和速度，安装前可取消。\n\n安装与卸载\n• Windows 新安装的文件夹和主程序统一使用「车拍助手」名称。\n• Windows 新增托盘菜单，可选择关闭窗口时退出或收到托盘。\n• 新增卸载确认页和进度提示，可核对版本和安装位置，保留照片与其他版本。\n• 修复 Windows 预览照片时偶发的文件占用问题，优化改名提示。\n\n从 1.2.0 首次升级需要完整下载一次。",
+      "version": "1.2.2",
+      "download_url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.2-Mac-AppleSilicon.zip",
+      "sha256": "c62729f65878b4952b9630f02dd2a9f21020e7bfa683fe45ea2d3ff596a32df3",
+      "release_notes": "车拍助手 v1.2.2\n\n原片预览\n• 把鼠标指向想看的细节，滚动滚轮即可围绕该位置放大或缩小。双击恢复全图。\n\n工作区大小可自由调整\n• 左右拖动中间的分隔条，调整原片区和标准点位区的宽度。\n• 导入照片后，上下拖动文件名下方的分隔条，调整大图和缩略图区的高度。\n• 调整后的比例自动保存。双击分隔条还原默认比例，拖动时按 Esc 取消。\n\n软件更新\n• 检查结果跟随深浅色主题，版本对比更清晰。检查或下载失败时，可展开查看详情。",
       "mandatory": false,
-      "size": 27331683,
+      "size": 27345200,
       "blockmap": {
         "format": 1,
-        "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.1-Mac-AppleSilicon.zip.map",
-        "size": 92609,
-        "sha256": "42770a3d42b8123b5fa25f986827df5a867f47e83b7bf733c140ec7ee51111e3"
+        "url": "https://github.com/1Ning1Ning/CarPhotoAssistant-Releases/releases/download/updates/CarPhotoAssistant-1.2.2-Mac-AppleSilicon.zip.map",
+        "size": 92273,
+        "sha256": "aca0863ea70ef5c0f3ee9da01ee78d54d5989ffc6bcf560b82ebdfaa958f4f16"
       }
     }
   }
